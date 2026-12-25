@@ -61,7 +61,7 @@
           font-size="17"
           font-weight="400"
           letter-spacing="0.2"
-          fill="#94A3B8">Distributed JVM Systems · Full-Stack Architecture · Infrastructure Automation</text>
+          fill="#94A3B8">Distributed JVM Systems · Event-Driven Architecture · Cloud-Native Infrastructure</text>
 
     <!-- Footer metadata -->
     <text x="64" y="220"
@@ -102,12 +102,12 @@
             font-size="12"
             font-weight="600"
             letter-spacing="0.8"
-            fill="#E2E8F0">TYPESCRIPT / REACT</text>
+            fill="#E2E8F0">POSTGRESQL / KAFKA</text>
       <text x="278" y="90"
             text-anchor="end"
             font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
             font-size="10.5"
-            fill="#64748B">WEB</text>
+            fill="#64748B">DATA</text>
 
       <!-- Row 3 -->
       <rect x="20" y="108" width="8" height="8" rx="2" fill="#2F81F7"/>
@@ -116,12 +116,12 @@
             font-size="12"
             font-weight="600"
             letter-spacing="0.8"
-            fill="#E2E8F0">PYTHON / CI-CD</text>
+            fill="#E2E8F0">DOCKER / KUBERNETES</text>
       <text x="278" y="116"
             text-anchor="end"
             font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
             font-size="10.5"
-            fill="#64748B">OPS</text>
+            fill="#64748B">CLOUD</text>
 
       <!-- Row 4 -->
       <rect x="20" y="134" width="8" height="8" rx="2" fill="#38BDF8"/>
@@ -130,12 +130,12 @@
             font-size="12"
             font-weight="600"
             letter-spacing="0.8"
-            fill="#E2E8F0">REDIS / MONGODB</text>
+            fill="#E2E8F0">TYPESCRIPT / REACT</text>
       <text x="278" y="142"
             text-anchor="end"
             font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
             font-size="10.5"
-            fill="#64748B">DATA</text>
+            fill="#64748B">WEB</text>
     </g>
   </g>
 
